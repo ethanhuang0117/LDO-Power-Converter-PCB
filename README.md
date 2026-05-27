@@ -14,10 +14,10 @@ A simple 5V-to-3.3V LDO power converter PCB designed in Altium Designer using th
 - MIC5317 Datasheet
 
 ## PCB Layout
-<img src="pcb_layout.png" width="500">
+<img src="media/pcb_layout.png" width="500">
 
 ## 3D PCB View
-<img src="3d_pcb_layout.png" width="500">
+<img src="media/3d_pcb_layout.png" width="500">
 
 ## Schematic
-<img src="schematic.png" width="500">
+<img src="media/schematic.png" width="500">
